@@ -1,0 +1,12 @@
+backend/backtester.db
+backend/__pycache__/
+backend/*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/.npm-cache/
+.npm-cache/
+.npm/
+.env
+*.log
+*.pyc
+__pycache__/
